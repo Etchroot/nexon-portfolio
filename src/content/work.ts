@@ -14,7 +14,6 @@ export const workItems: WorkItem[] = [
     stat: '사용자가 직접 고친 것을 보고 거절된 항목만 고치는 팝업을 더했습니다.',
     images: [
       { src: '/img/imagine-revision-approve.jpg', alt: '이매진아레나 외형 수정안 확인 화면', caption: 'AI가 고친 곳을 표시하고 사용자가 그대로 그릴지 직접 고칠지 고르는 화면입니다.', portrait: true },
-      { src: '/img/imagine-card-preview.jpg', alt: '이매진아레나 그림이 준비된 화면', caption: '그림이 준비된 화면입니다. 아래 후보 칸에서 그림을 고릅니다.', portrait: true },
     ],
     links: [{ label: '이매진아레나 상세', href: '#imaginarena' }],
   },

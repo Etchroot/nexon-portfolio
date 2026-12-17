@@ -92,7 +92,6 @@ export const imaginarena: CaseStudy = {
   figures: [
     { src: '/img/imagine-review-blocked.jpg', alt: '이매진아레나 검수에서 막힌 화면', caption: '검수에서 막힌 화면입니다. 외형만 고치거나 전체를 고쳐 다시 그릴 수 있습니다.', portrait: true },
     { src: '/img/imagine-revision-approve.jpg', alt: '이매진아레나 외형 수정안 확인 화면', caption: 'AI가 고친 곳을 표시한 수정안입니다. 그대로 그릴지 직접 고칠지 고릅니다.', portrait: true },
-    { src: '/img/imagine-card-preview.jpg', alt: '이매진아레나 그림이 준비된 화면', caption: '그림이 준비된 화면입니다. 아래 후보 칸에서 그림을 고릅니다.', portrait: true },
     { src: '/img/imagine-waiting.png', alt: '이매진아레나 대결 대기 화면', caption: '대결 대기 화면. 상대 카드를 눌러 설정을 읽게 안내합니다', portrait: true },
     { src: '/img/imagine-battle.png', alt: '이매진아레나 대결 진행 화면', caption: 'AI가 쓴 전투 이야기가 한 글자씩 나오는 관전 화면', portrait: true },
     { src: '/img/imagine-leaderboard.png', alt: '이매진아레나 순위표 화면', caption: '순위표. 공용 부품과 토큰으로 만든 화면', portrait: true },

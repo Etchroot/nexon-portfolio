@@ -61,7 +61,7 @@ export const projects: Project[] = [
     team: '1인',
     tags: ['React', 'TypeScript', 'Vite', 'Canvas', '디자인시스템', '모바일'],
     openDate: '2026.07',
-    links: [],
+    links: [{ label: '토스 앱에서 열기', href: 'https://minion.toss.im/fOet6P9f' }],
   },
   {
     id: 'naengtalk',
@@ -70,7 +70,7 @@ export const projects: Project[] = [
     period: '2026.09 ~',
     team: '1인',
     tags: ['생성형AI', 'Supabase', '모바일'],
-    links: [],
+    links: [{ label: '웹 앱', href: 'https://naengtalk.expo.app' }],
   },
   {
     id: 'clean',
