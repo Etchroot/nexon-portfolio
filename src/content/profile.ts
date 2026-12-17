@@ -3,7 +3,7 @@ export const profile = {
   role: '웹 프론트엔드 엔지니어 지원',
   applyFor: '넥슨코리아 AI본부 웹 프론트엔드 엔지니어 (인턴) 지원',
   /** 첫 화면 맨 위의 소개 세 줄. 명근님 확정 문장 그대로 */
-  headline: '사람이 고쳐 쓰는 AI 화면을 만듭니다.',
+  headline: '사용자가 직접 고쳐 쓸 수 있는 AI 화면 컴포넌트를 만듭니다.',
   introLines: ['웹 프론트엔드 개발자 차명근입니다.', '직접 만든 서비스를 출시하고 운영합니다.'],
   email: 'jjamyeong@gmail.com',
   github: 'https://github.com/Etchroot',
