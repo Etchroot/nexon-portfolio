@@ -7,7 +7,7 @@ import { projects } from '../content/projects'
 import type { CaseStudy } from '../content/types'
 import s from './print.module.css'
 
-const SITE_URL = '[확인 필요: 배포 주소]'
+const SITE_URL = 'https://nexon-portfolio.pages.dev'
 
 function urlText(href: string) {
   return href.replace(/^https?:\/\//, '').replace(/\/$/, '')
@@ -189,9 +189,7 @@ export function PrintPage() {
           <dt>GitHub</dt>
           <dd>{urlText(profile.github)}</dd>
           <dt>웹 포트폴리오</dt>
-          <dd>
-            <Pending>{SITE_URL}</Pending>
-          </dd>
+          <dd>{urlText(SITE_URL)}</dd>
         </dl>
       </section>
 
