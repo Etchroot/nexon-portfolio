@@ -70,6 +70,7 @@ export const projects: Project[] = [
     period: '2026.09 ~',
     team: '1인',
     tags: ['생성형AI', 'Supabase', '모바일'],
+    image: '/img/naengtalk-screens.jpg',
     links: [{ label: '웹 앱', href: 'https://naengtalk.expo.app' }],
   },
   {
