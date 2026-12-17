@@ -6,8 +6,9 @@ import type { CaseStudy } from './types'
 export const imaginarena: CaseStudy = {
   id: 'imaginarena',
   title: '이매진아레나',
+  // 넓은 화면에서는 \n 자리에서 줄을 바꾼다. 좁은 화면과 PDF에서는 그냥 띄어쓰기가 된다
   summary:
-    '사용자가 글로 쓴 캐릭터를 AI가 카드 그림으로 그리고 두 캐릭터가 맞붙는 전투 이야기까지 써서 보여 주는 웹 게임입니다.',
+    '사용자가 글로 쓴 캐릭터를 AI가 카드 그림으로 그리고\n두 캐릭터가 맞붙는 전투 이야기까지 써서 보여 주는 웹 게임입니다.',
   period: '2026.09.13 ~ 운영 중 (2026.11.24 토스 미니앱 출시)',
   team: '1인 개발',
   stack: [

@@ -21,6 +21,8 @@
 
 .summary {
   text-wrap: balance;
+  /* 글 데이터의 줄바꿈 자리를 넓은 화면에서 그대로 따른다 */
+  white-space: pre-line;
   margin: 0;
   max-width: 760px;
   color: var(--color-ink-2);
@@ -257,6 +259,9 @@
 }
 
 @media (max-width: 640px) {
+  .summary {
+    white-space: normal;
+  }
   .case {
     padding: var(--space-4);
   }

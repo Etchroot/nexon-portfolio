@@ -70,7 +70,7 @@ export const workItems: WorkItem[] = [
       '개발, 테스트, 심사용, 실서비스 서버 4개 분리 운영',
       '출시 후 약 2주 동안 실제 플레이 47명, 대결 1,379판',
     ],
-    stat: '출시 후 2주 동안 앱을 v0.3.6까지 업데이트',
+    stat: '출시 후 3주 동안 실서비스 업데이트 35회',
     images: [{ src: '/img/imagine-thumbnail.jpg', alt: '이매진아레나 대표 이미지', caption: '이매진아레나 앱인토스 등록 이미지' }],
     links: [{ label: '이매진아레나 상세', href: '#imaginarena' }],
   },
