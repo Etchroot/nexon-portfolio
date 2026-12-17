@@ -1,0 +1,398 @@
+@page {
+  size: A4;
+  margin: 0;
+}
+
+.doc {
+  background: #d9dbe0;
+  padding: 10mm 0;
+  color: var(--color-ink);
+  font-size: 10pt;
+  line-height: 1.6;
+}
+
+.page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto 10mm;
+  padding: 16mm 16mm 14mm;
+  background: #fff;
+  overflow: hidden;
+  break-after: page;
+}
+
+@media print {
+  .doc {
+    background: none;
+    padding: 0;
+  }
+  .page {
+    margin: 0;
+    height: 297mm;
+  }
+}
+
+.kicker {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 9pt;
+  font-weight: 700;
+}
+
+.h2 {
+  margin: 1mm 0 3mm;
+  font-size: 18pt;
+  letter-spacing: -0.02em;
+}
+
+.h3 {
+  margin: 5mm 0 2mm;
+  padding-top: 2mm;
+  border-top: 1px solid var(--color-line);
+  font-size: 11pt;
+}
+
+.lead {
+  text-wrap: balance;
+  margin: 0 0 2mm;
+  color: var(--color-ink-2);
+  font-size: 11pt;
+}
+
+.meta,
+.stack {
+  margin: 0;
+  color: var(--color-ink-3);
+  font-size: 8.5pt;
+}
+
+.p {
+  margin: 0 0 1.5mm;
+}
+
+.ul {
+  margin: 0 0 2mm;
+  padding-left: 4.5mm;
+}
+
+.ul li + li {
+  margin-top: 0.8mm;
+}
+
+.label {
+  margin: 2mm 0 1mm;
+  font-weight: 700;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4mm;
+}
+
+.split > div {
+  padding: 1mm 3mm;
+  border-radius: 2mm;
+  background: var(--color-bg);
+}
+
+.figs {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  gap: 3mm;
+  margin: 4mm 0 1mm;
+}
+
+.figsOne {
+  grid-template-columns: 1fr 1fr;
+}
+
+.figs figure {
+  margin: 0;
+}
+
+.figPortrait img {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 72mm;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 1.5mm;
+}
+
+.figLandscape {
+  grid-column: span 2;
+}
+
+.figLandscape img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 1.5mm;
+}
+
+.figs figcaption {
+  margin-top: 1mm;
+  color: var(--color-ink-3);
+  font-size: 7.5pt;
+  line-height: 1.4;
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5mm;
+}
+
+.metric {
+  padding: 2.5mm 3mm;
+  border: 1px solid var(--color-line);
+  border-radius: 2mm;
+  break-inside: avoid;
+}
+
+.metric p {
+  margin: 0;
+}
+
+.metricLabel {
+  color: var(--color-ink-3);
+  font-size: 8pt;
+}
+
+.metricValue {
+  text-wrap: balance;
+  font-size: 11.5pt;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.before {
+  color: var(--color-ink-3);
+  font-weight: 600;
+}
+
+.metricNote {
+  color: var(--color-ink-3);
+  font-size: 7.5pt;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8.8pt;
+}
+
+.table th,
+.table td {
+  padding: 1.8mm 2mm;
+  border-bottom: 1px solid var(--color-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.table th {
+  color: var(--color-ink-3);
+  font-weight: 600;
+}
+
+.table tr {
+  break-inside: avoid;
+}
+
+.group {
+  color: var(--color-ink-3);
+  font-size: 7.5pt;
+}
+
+.strong {
+  color: var(--color-strong);
+  font-weight: 700;
+}
+
+.partial {
+  color: var(--color-partial);
+  font-weight: 700;
+}
+
+.small {
+  color: var(--color-ink-3);
+  font-size: 7.5pt;
+}
+
+.linkLine {
+  display: block;
+  color: var(--color-ink-2);
+  font-size: 7.5pt;
+}
+
+.line {
+  display: block;
+}
+
+.history {
+  display: grid;
+  grid-template-columns: 18mm 1fr;
+  gap: 1.5mm 4mm;
+  margin: 0;
+}
+
+.history dt {
+  color: var(--color-ink-3);
+  font-weight: 700;
+}
+
+.history dd {
+  margin: 0;
+}
+
+.pending {
+  background: var(--color-partial-soft);
+  color: var(--color-partial);
+}
+
+.cover {
+  display: flex;
+  flex-direction: column;
+}
+
+.name {
+  margin: 6mm 0 4mm;
+  font-size: 30pt;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.introLine {
+  margin: 0;
+  color: var(--color-ink-2);
+  font-size: 14pt;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.introLine:last-of-type {
+  margin-bottom: 10mm;
+}
+
+.coverGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5mm;
+}
+
+.highlight img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 2mm;
+  background: var(--color-hero);
+}
+
+.hlKicker {
+  margin: 3mm 0 0;
+  color: var(--color-accent);
+  font-size: 8.5pt;
+  font-weight: 700;
+}
+
+.hlTitle {
+  text-wrap: balance;
+  margin: 1mm 0;
+  font-size: 11pt;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.hlBody {
+  margin: 0;
+  color: var(--color-ink-2);
+  font-size: 8.5pt;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 30mm 1fr;
+  gap: 1.5mm 4mm;
+  margin: auto 0 0;
+  padding-top: 6mm;
+  border-top: 1px solid var(--color-line);
+}
+
+.contact dt {
+  color: var(--color-ink-3);
+  font-weight: 700;
+}
+
+.contact dd {
+  margin: 0;
+}
+
+/* 종이에서는 줄바꿈만으로 문장을 나눈다 */
+.doc :global(.sentence + .sentence) {
+  margin-top: 0;
+}
+
+.work {
+  display: grid;
+  gap: 4mm;
+  margin-top: 3mm;
+}
+
+.workItem {
+  display: grid;
+  grid-template-columns: 40mm 1fr;
+  align-items: start;
+  gap: 5mm;
+  padding-top: 3.5mm;
+  border-top: 1px solid var(--color-line);
+  break-inside: avoid;
+}
+
+.workItem img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 1.5mm;
+}
+
+.workItem img.workPortrait {
+  aspect-ratio: 4 / 3;
+}
+
+/* 두 장이면 나란히 놓고 위쪽 3/4만 보여 준다 */
+.workPair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5mm;
+}
+
+.workPair img.workPortrait {
+  aspect-ratio: 3 / 4;
+}
+
+.workItem p {
+  margin: 0;
+}
+
+.workTitle {
+  margin: 0.5mm 0 1mm !important;
+  font-size: 11pt;
+  font-weight: 800;
+  text-wrap: balance;
+}
+
+.workBody {
+  color: var(--color-ink-2);
+  font-size: 8.8pt;
+}
+
+.workStat {
+  margin-top: 1.5mm !important;
+  font-size: 8.8pt;
+  font-weight: 700;
+}

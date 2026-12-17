@@ -1,0 +1,130 @@
+.list {
+  display: grid;
+  gap: var(--space-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  align-items: center;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.num {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: var(--text-sm);
+  font-weight: 800;
+}
+
+.title {
+  margin: var(--space-1) 0 var(--space-3);
+  font-size: var(--text-xl);
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+}
+
+.body {
+  margin: 0;
+  color: var(--color-ink-2);
+}
+
+.stat {
+  text-wrap: balance;
+  margin: var(--space-4) 0 0;
+  padding: var(--space-3) var(--space-4);
+  border-left: 3px solid var(--color-accent);
+  background: var(--color-accent-soft);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-weight: 700;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+  font-size: var(--text-sm);
+  font-weight: 700;
+}
+
+.links a {
+  color: var(--color-accent);
+}
+
+.figures {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-3);
+}
+
+.figure {
+  flex: 1;
+  margin: 0;
+}
+
+/* 세로로 긴 휴대폰 화면 두 장을 나란히 둔다 */
+.pair .portrait img {
+  max-width: 160px;
+}
+
+.pair figcaption {
+  text-align: left;
+}
+
+.figure img {
+  width: 100%;
+  border-radius: var(--radius-sm);
+  background: var(--color-hero);
+  object-fit: cover;
+}
+
+.portrait img {
+  max-width: 200px;
+  margin: 0 auto;
+  aspect-ratio: 9 / 16;
+  object-position: top;
+}
+
+.landscape img {
+  aspect-ratio: 16 / 10;
+}
+
+.figure figcaption {
+  text-wrap: balance;
+  margin-top: var(--space-2);
+  color: var(--color-ink-3);
+  font-size: var(--text-xs);
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .item {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+    padding: var(--space-5);
+  }
+  .figures {
+    order: -1;
+  }
+  .portrait img {
+    max-width: 160px;
+    aspect-ratio: 3 / 4;
+  }
+}
+
+@media (max-width: 640px) {
+  .item {
+    padding: var(--space-4);
+  }
+  .title {
+    font-size: var(--text-lg);
+  }
+}

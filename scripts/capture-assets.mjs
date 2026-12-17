@@ -1,0 +1,10 @@
+import { chromium } from 'playwright';
+const out = process.argv[2];
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: 390, height: 780 }, deviceScaleFactor: 2 });
+await p.goto('https://snowglobe-rolling-paper.vercel.app/globe/demo', { waitUntil: 'networkidle', timeout: 60000 });
+await p.waitForTimeout(6000);
+await p.screenshot({ path: out + '/snow-demo-mobile.png' });
+const r = await p.request.get('https://i.ytimg.com/vi/nYi8mjsfV_M/hqdefault.jpg');
+const fs = await import('fs'); fs.writeFileSync(out + '/jan-thumb.jpg', await r.body());
+await b.close();
