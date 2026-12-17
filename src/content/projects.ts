@@ -45,7 +45,7 @@ export const projects: Project[] = [
   {
     id: 'deepsea',
     name: '심해 원정대',
-    oneLine: '모든 접속자가 하나의 잠수정을 30초씩 이어 조종하는 실시간 협동 웹 게임. WebSocket으로 모든 화면을 맞춥니다',
+    oneLine: '모든 접속자가 하나의 잠수정을 30초씩 이어 조종하는 실시간 협동 웹 게임. WebSocket으로 모든 화면 동기화',
     period: '2026.11',
     team: '1인',
     tags: ['실시간', 'Canvas'],
@@ -56,7 +56,7 @@ export const projects: Project[] = [
   {
     id: 'bubble',
     name: '비눗방울은 괜찮잖아',
-    oneLine: '입김으로 비눗방울을 만드는 미니앱. pixi.js로 그리고 토스 디자인 시스템 부품을 썼습니다',
+    oneLine: '입김으로 비눗방울을 만드는 미니앱. pixi.js로 그리고 토스 디자인 시스템 부품 사용',
     period: '2026.07 (약 2주)',
     team: '1인',
     tags: ['React', 'TypeScript', 'Vite', 'Canvas', '디자인시스템', '모바일'],
@@ -66,7 +66,7 @@ export const projects: Project[] = [
   {
     id: 'naengtalk',
     name: '냉톡',
-    oneLine: 'AI 냉장고 관리와 레시피 앱. OCR 결과는 사용자 확인과 서버 검증을 거친 뒤에만 저장합니다',
+    oneLine: 'AI 냉장고 관리와 레시피 앱. OCR 결과는 사용자 확인과 서버 검증 후에만 저장',
     period: '2026.09 ~',
     team: '1인',
     tags: ['생성형AI', 'Supabase', '모바일'],

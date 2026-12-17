@@ -43,7 +43,7 @@ export interface CaseStudy {
   problem: string[]
   role: string[]
   decisions: { situation: string; choice: string; result: string }[]
-  process: { ai: string[]; me: string[]; frontend?: string[] }
+  process: { ai: string[]; me: string[]; frontend?: { label: string; points: string[] }[] }
   metrics: Metric[]
   lessons: string[]
   links: LinkItem[]
@@ -67,7 +67,8 @@ export interface Project {
 export interface WorkItem {
   id: string
   title: string
-  body: string
+  /** 개조식 본문. 한 줄에 하나씩 */
+  points: string[]
   stat: string
   images: Figure[]
   links: LinkItem[]

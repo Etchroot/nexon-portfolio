@@ -33,7 +33,13 @@
 
 .body {
   margin: 0;
+  padding-left: 1.2em;
+  list-style: disc;
   color: var(--color-ink-2);
+}
+
+.body li + li {
+  margin-top: var(--space-1);
 }
 
 .stat {

@@ -24,8 +24,10 @@ function CasePages({ data, n }: { data: CaseStudy; n: number }) {
     <>
       <p className={s.label}>구현에서 챙긴 것</p>
       <ul className={s.ul}>
-        {data.process.frontend.map((t) => (
-          <li key={t}><Sentences text={t} /></li>
+        {data.process.frontend.map((f) => (
+          <li key={f.label}>
+            <strong>{f.label}</strong>: {f.points.join(' / ')}
+          </li>
         ))}
       </ul>
     </>
@@ -72,11 +74,11 @@ function CasePages({ data, n }: { data: CaseStudy; n: number }) {
         </div>
 
         <h3 className={s.h3}>1. 문제</h3>
-        {data.problem.map((p) => (
-          <p key={p} className={s.p}>
-            <Sentences text={p} />
-          </p>
-        ))}
+        <ul className={s.ul}>
+          {data.problem.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
 
         <h3 className={s.h3}>4. 결과</h3>
         <div className={s.metrics}>
@@ -210,9 +212,11 @@ export function PrintPage() {
               <div>
                 <p className={s.hlKicker}>{String(i + 1).padStart(2, '0')}</p>
                 <p className={s.workTitle}>{w.title}</p>
-                <p className={s.workBody}>
-                  <Sentences text={w.body} />
-                </p>
+                <ul className={s.workBody}>
+                  {w.points.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
                 <p className={s.workStat}>
                   <Sentences text={w.stat} />
                 </p>

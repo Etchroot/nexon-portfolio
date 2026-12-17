@@ -387,6 +387,8 @@
 }
 
 .workBody {
+  margin: 0;
+  padding-left: 1.2em;
   color: var(--color-ink-2);
   font-size: 8.8pt;
 }

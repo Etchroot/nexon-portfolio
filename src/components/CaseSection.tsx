@@ -54,11 +54,13 @@ export function CaseSection({ data, index }: { data: CaseStudy; index: number })
           </div>
 
           <Step n={1} title="문제">
-            {data.problem.map((p) => (
-              <p key={p}>
-                <Text>{p}</Text>
-              </p>
-            ))}
+            <ul>
+              {data.problem.map((p) => (
+                <li key={p}>
+                  <Text>{p}</Text>
+                </li>
+              ))}
+            </ul>
           </Step>
 
           <Step n={2} title="내 역할과 판단">
@@ -114,21 +116,16 @@ export function CaseSection({ data, index }: { data: CaseStudy; index: number })
               <>
                 <p className={s.subhead}>구현에서 챙긴 것</p>
                 <ul className={s.frontList}>
-                  {data.process.frontend.map((t) => {
-                    const [label, ...rest] = t.split(': ')
-                    return (
-                      <li key={t}>
-                        {rest.length ? (
-                          <>
-                            <strong className="sentence">{label}</strong>
-                            <Sentences text={rest.join(': ')} />
-                          </>
-                        ) : (
-                          t
-                        )}
-                      </li>
-                    )
-                  })}
+                  {data.process.frontend.map((f) => (
+                    <li key={f.label}>
+                      <strong className="sentence">{f.label}</strong>
+                      {f.points.map((pt) => (
+                        <span key={pt} className="sentence">
+                          {pt}
+                        </span>
+                      ))}
+                    </li>
+                  ))}
                 </ul>
               </>
             )}

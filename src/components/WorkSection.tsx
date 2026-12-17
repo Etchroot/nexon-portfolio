@@ -15,9 +15,11 @@ export function WorkSection() {
               <div className={s.text}>
                 <p className={s.num}>{String(i + 1).padStart(2, '0')}</p>
                 <h3 className={s.title}>{w.title}</h3>
-                <p className={s.body}>
-                  <Sentences text={w.body} />
-                </p>
+                <ul className={s.body}>
+                  {w.points.map((pt) => (
+                    <li key={pt}>{pt}</li>
+                  ))}
+                </ul>
                 <p className={s.stat}>
                   <Sentences text={w.stat} />
                 </p>
