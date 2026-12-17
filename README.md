@@ -9,7 +9,7 @@
  React와 Vite, TypeScript로 만들었습니다.
 전체 프로젝트 섹션의 필터와 보기 방식은 Zustand(상태 관리 라이브러리)로 관리합니다. Zustand는 이 포트폴리오에서 처음 썼습니다.
 
-- 웹: https://nexon-portfolio.pages.dev (Cloudflare Pages. main에 푸시하면 자동 배포)
+- 웹: https://nexon-portfolio.pages.dev (Cloudflare Pages)
 - PDF: `public/chamyeonggeun-portfolio.pdf` (A4 12쪽, 웹과 같은 내용)
 - 연락: jjamyeong@gmail.com, https://github.com/Etchroot
 
