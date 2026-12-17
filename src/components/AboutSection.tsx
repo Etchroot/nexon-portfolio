@@ -16,7 +16,7 @@ export function AboutSection() {
   return (
     <section id="about" className={layout.section} aria-labelledby="about-title">
       <div className="container">
-        <SectionHead id="about" eyebrow="이력과 연락" title={profile.name} lead={[profile.headline, ...profile.introLines].join(' ')} />
+        <SectionHead id="about" eyebrow="이력과 연락" title="이력" />
         <div className={s.layout}>
           <Card className={s.history}>
             <dl className={s.list}>
