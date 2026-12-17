@@ -192,8 +192,9 @@ export const janhyang: CaseStudy = {
     },
   ],
   process: {
-    ai: ['[확인 필요: 잔향에서 AI 도구가 맡은 부분]'],
+    ai: ['3D 지도와 파티클, 손동작 입력, 미니게임의 화면 코드는 AI 코딩 도구인 Claude Code가 작성했습니다.'],
     me: [
+      '무엇을 어떻게 보여 줄지 정하고 결과를 화면에서 확인해 고쳤습니다.',
       'Python 크롤링으로 향료 데이터를 모아 분석할 수 있는 형태로 정리했습니다.',
       'MediaPipe의 실시간 동작 인식 결과를 웹 화면 입력과 연결해 손동작으로 화면을 조작하게 했습니다.',
     ],
@@ -202,7 +203,9 @@ export const janhyang: CaseStudy = {
     { label: '3D 지도에 올린 데이터', after: '향료 2,387개와 향 카테고리 약 161개' },
     { label: '결과', after: 'MS AI 엔지니어 과정 최종 발표 우승' },
   ],
-  lessons: ['[확인 필요: 잔향에서 배운 점]'],
+  lessons: [
+    'AI 모델의 결과를 글로만 보여 주면 왜 그 향이 추천됐는지 알기 어렵습니다. 후보가 좁혀지는 과정을 사용자가 보고 조작하게 만드는 것이 화면을 만드는 사람의 일이라는 점을 배웠습니다.',
+  ],
   links: [
     { label: 'GitHub', href: 'https://github.com/Etchroot/perfume-map' },
     { label: '시연 영상', href: 'https://youtube.com/shorts/nYi8mjsfV_M' },
