@@ -37,7 +37,6 @@ export function ProjectExplorer() {
           id="projects"
           eyebrow="전체 프로젝트"
           title={`만든 것 ${projects.length}개`}
-          lead="기술 태그를 누르면 그 기술을 모두 쓴 프로젝트만 남습니다. 필터와 보기 방식은 Zustand로 관리하고 주소창에도 남깁니다."
           aside={
             <div className={s.viewToggle} role="group" aria-label="보기 방식">
               <Chip pressed={view === 'grid'} onClick={() => setView('grid')}>
