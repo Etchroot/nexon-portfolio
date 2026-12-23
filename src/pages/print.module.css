@@ -329,6 +329,7 @@
 }
 
 .hlTitle {
+  white-space: pre-line;
   text-wrap: balance;
   margin: 1mm 0;
   font-size: 11pt;
